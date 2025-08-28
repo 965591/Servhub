@@ -1,0 +1,56 @@
+.navbar-nav a{
+  font-size:18px;
+}
+
+.contant{
+  margin-top:10px;
+}
+.buttons{
+  margin-left: 100px;
+}
+.containerw{
+  border:1px solid;
+  margin:20px;
+  border-radius:10px
+  
+}
+.card1,.card2,.card3,.card4{
+ border :none !important;
+    box-shadow: 15px 20px 20px rgba(96, 93, 93, 0.3),
+                inset 4px 4px 10px white;
+    border-radius: 20px !important;
+    overflow: hidden;
+    
+    transition: .2s;
+    height:200px ;
+    width:300px
+}
+.img_back{
+background-color: transparent !important;
+
+}
+.loho{
+  margin-right: 5px;
+}
+
+.ico{
+
+  display: inline-block;
+  border-radius: 60px;
+  box-shadow: 0 0 2px #888;
+  padding: 0.5em 0.6em;
+  margin:5px
+}
+.pro{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+.foot{
+  margin: 50px 0 0 50px;
+
+}
+.txt{
+  color:white !important;
+  font-size: 25px  !important;
+}
